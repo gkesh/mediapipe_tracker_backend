@@ -68,6 +68,8 @@ A joblib file depends on the scikit-learn version that created it, so install th
 pip install "scikit-learn==<training version>"
 ```
 
+> For this project `version 1.8` was chosen due to some compatibility issues.
+
 ## Usage
 
 Run from the project root so the relative paths resolve:
@@ -76,14 +78,18 @@ Run from the project root so the relative paths resolve:
 python main.py
 ```
 
-### Emotion classifier API
+### Emotion classifier API with FaceLandmarkers
 
 ```python
 from classifiers.emotions import EmotionClassifier
+from trackers.face import FaceDetector
 
+face_detector = FaceDetector()
 classifier = EmotionClassifier()
 
-# detection_result comes from the FaceLandmarker
+# ... Setup code to prepare image and configure the landmarker
+
+detection_results = face_detector.track(img, timestamp)
 label = classifier.classify(detection_result)
 ```
 
