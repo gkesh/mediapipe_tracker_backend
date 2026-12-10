@@ -103,7 +103,7 @@ label = classifier.classify(detection_result)
 
 Probabilities are smoothed across frames with an exponential moving average, and the smoothing state is reset when the face is lost.
 
-To further remove the stutter in emotion classes, `"uncertain"` has been removed for now to show the most recently found class, which yielded better resutls overall.
+> To further remove the stutter in emotion classes, `"uncertain"` has been removed for now to show the most recently found class, which yielded better resutls overall.
 
 ## Notes
 
