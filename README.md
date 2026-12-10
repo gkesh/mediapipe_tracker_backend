@@ -3,10 +3,8 @@
 Real-time tracking backend for driving a 3D model. It reads a webcam stream and runs [MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/guide) landmarkers for **face**, **hands** and **pose**, and adds a lightweight **emotion classifier** that works from facial blendshapes.
 
 ## Screenshots
-
-![Tracking example 1](screenshots/swash-2026-11-08_22%3A33%3A42.png)
-
-![Tracking example 2](screenshots/swash-2026-12-10_01%3A28%3A39.png)
+|---|---|
+| ![Tracking example 1](screenshots/screen_angry.png) | ![Tracking example 2](screenshots/screen_surprised.png) |
 
 ## Features
 
